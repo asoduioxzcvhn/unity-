@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - player
+  - jiangshi
+  - SpawnPoint
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - player
+  - Water
+  - UI
+  - dabeijing
+  - beijing
+  - changjing
+  - dimian
+  - coin
+  - jiangshi
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: dabeijing
+    uniqueID: 2000346309
+    locked: 0
+  - name: zhongbeijing
+    uniqueID: 2054116045
+    locked: 0
+  - name: bejiing
+    uniqueID: 242840999
+    locked: 0
+  - name: dimian
+    uniqueID: 2195511547
+    locked: 0
+  - name: player
+    uniqueID: 3598317215
+    locked: 0
+  - name: coin
+    uniqueID: 1736722553
+    locked: 0
